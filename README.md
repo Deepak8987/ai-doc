@@ -8,6 +8,12 @@ MedShield AI brings sample vital signs, a demo risk assessment, report review, m
   <img src="docs/images/medshield-dashboard.svg" alt="MedShield AI dashboard preview showing simulated vitals and health trend charts" width="100%" />
 </p>
 
+## Prototype workflow image
+
+![Six-screen MedShield AI workflow concept](docs/images/medshield-workflow.png)
+
+This separate concept image shows the broader six-screen workflow. Some labels in the illustration describe intended or illustrative capabilities; the current React demo uses simulated readings and local demo behavior. See **What it demonstrates** for what is implemented.
+
 > **Prototype notice:** All patient information and readings are synthetic. This project is for demonstration and learning only. It is not a medical device, clinical service, or secure health record system.
 
 ## What it demonstrates
